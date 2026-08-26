@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZR_R006_TRAVELCAS'
+@MappingRole: true
+define role ZR_R006_TRAVELCAS {
+  grant select on ZR_R006_TRAVELCAS
+  where TRUE;
+}

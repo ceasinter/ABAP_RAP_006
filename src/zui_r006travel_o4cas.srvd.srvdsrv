@@ -1,0 +1,12 @@
+@EndUserText: {
+  label: 'SD para ZC_R006_TRAVELCAS'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_R006_TRAVELCAS'
+  }
+}
+define service ZUI_R006TRAVEL_O4CAS
+  provider contracts odata_v4_ui {
+  expose ZC_R006_TRAVELCAS as Travel;
+}
